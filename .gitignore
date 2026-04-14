@@ -1,0 +1,30 @@
+# Entornos virtuales
+venv/
+env/
+.env
+bin/
+lib/
+include/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos
+*.csv
+*.xlsx
+*.json
+*.sqlite3
+
+# Configuración de editores
+.cursor/
+.vscode/
+.DS_Store
+
+# Archivos de metadatos de Windows
+*:Zone.Identifier
+
+# Instaladores de Python
+get-pip.py
+*.whl
